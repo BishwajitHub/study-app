@@ -37,7 +37,7 @@ npm install
 ```
 npm run dev
 ```
-Then open the link it gives you (usually http://localhost:5173) in your browser.
+Then open the link it gives you (usually http://localhost:5173/) in your browser.
 
 ## 7. Try it out
 1. Sign up with an email/password.

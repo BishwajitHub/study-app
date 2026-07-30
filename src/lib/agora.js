@@ -2,4 +2,4 @@
 // 2. Create a project -> choose "Testing mode: APP ID" (no token needed while testing)
 // 3. Copy your App ID and paste it below
 
-export const AGORA_APP_ID = 'YOUR_AGORA_APP_ID'
+export const AGORA_APP_ID = '8ea9c7e6fae4459a8d89fd3c3c695b07'
